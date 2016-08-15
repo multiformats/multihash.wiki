@@ -2,11 +2,11 @@ Is the goal to collect every hash? Or just the common useful ones?
 
 Should it include error detection hashes such as crc32 and checksums?
 
+What about [password hashing functions](https://en.wikipedia.org/wiki/Key_derivation_function)? [Argon2](https://en.wikipedia.org/wiki/Argon2), scrypt, bscrypt, crypt, DES, PBKDF2? They need rounds/salts, how should that be dealt with?
+
 Are 'keyed' hash functions (message authentication code) wanted? [Poly1305](https://en.wikipedia.org/wiki/Poly1305) for example.
 
 Some hashes such as MD6 can be both keyed and non-keyed. Should those be separate variants?
-
-What about [password hashing functions](https://en.wikipedia.org/wiki/Key_derivation_function)? They need rounds/salts. Argo2, scrypt, bscrypt, crypt, DES, PBKDF2?
 
 Crypto-currency hashes? [Dagger](http://www.hashcash.org/papers/dagger.html), [Ethash](https://github.com/ethereum/wiki/wiki/Ethash).
 
